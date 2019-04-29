@@ -17,15 +17,8 @@ OpenGL capabilities.
 improvements.
 * Version 2.3 is a work in progress by [Humberto A. Sanchez II](https://www.linkedin.com/in/hasii/) to make this project work in Python 3. Additionally, it beefs up the documentation, the demonstration program, as well as a major internal refactoring for future maintainability
 
-
+## 
 
 <h2><a name="Themes"></a>Themes</h2>
-Themes
-provide a centralised way of customising the appearance of Albow
-widgets on a per-class basis. There are three parts to the theme
-system: theme properties, which are attributes that get looked up
-automatically in the currently active themes; the Theme class,
-instances of which hold values for the theme properties of a particular
-class; and the theme module, which holds a default hierarchy of Theme
-instances that your application can replace. See the documentation
-pages on each of these for more details.
+Themes provide a centralised way of customising the appearance of Albow widgets on a per-class basis. There are three parts to the theme system: theme properties, which are attributes that get looked up automatically in the currently active themes; the Theme class, instances of which hold values for the theme properties of a articular
+class; and the theme module, which holds a default hierarchy of Theme instances that your application can replace. See the documentation pages on each of these for more details.
