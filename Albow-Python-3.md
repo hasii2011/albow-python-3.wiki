@@ -1,4 +1,4 @@
-Welcome to the albow-Python-3 Wiki!
+Welcome to the Albow-Python-3 Wiki!
 
 <br>
 This is a framework for creating a GUI using
