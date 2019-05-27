@@ -8,6 +8,7 @@ Version 2.6
  * Provides mechanism to allow API consumer to receive their own user events
  * time_base was not being properly initialized
  * Pygame events were not being properly augmented
+ * Albow is now running on and using 3.7 features
 
 Version 2.5.6
 
