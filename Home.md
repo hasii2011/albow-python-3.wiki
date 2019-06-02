@@ -4,7 +4,7 @@ The online documentation is [here](https://hasii2011.github.io)
 
 ### Version 2.7
 
-This was a much needed internal stability and refactoring release;  External API user won't see much of a functionality increase.  The issue #s fixed are:
+This was a much needed internal stability and refactoring release.  External API users won't see much of a functionality increase.  The issue #s fixed are:
 
  * [#11](https://github.com/hasii2011/albow-python-3/issues/11)
  * [#8](https://github.com/hasii2011/albow-python-3/issues/8)
