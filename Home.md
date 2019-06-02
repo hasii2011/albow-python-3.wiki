@@ -2,6 +2,18 @@ Welcome to the albow-python-3 wiki!
 
 The online documentation is [here](https://hasii2011.github.io)
 
+Version 2.7
+This was a much needed internal stability and refactoring release;  External API user won't see much of a functionality increase.  The issue #s fixed are:
+ * [#11](https://github.com/hasii2011/albow-python-3/issues/11)
+ * [#8](https://github.com/hasii2011/albow-python-3/issues/8)
+ * [#9](https://github.com/hasii2011/albow-python-3/issues/9)
+ * [#18](https://github.com/hasii2011/albow-python-3/issues/18)
+ * [#1](https://github.com/hasii2011/albow-python-3/issues/1)
+ * [#17 ](https://github.com/hasii2011/albow-python-3/issues/17)
+ * [#38](https://github.com/hasii2011/albow-python-3/issues/38)
+ * [#37](https://github.com/hasii2011/albow-python-3/issues/37)
+
+ 
 Version 2.6
  * Includes new read-only text box widget
  * Enhanced the Button L & F to give it 3D look
