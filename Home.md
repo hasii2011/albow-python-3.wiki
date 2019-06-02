@@ -14,6 +14,7 @@ This was a much needed internal stability and refactoring release.  External API
  * [#17 ](https://github.com/hasii2011/albow-python-3/issues/17)
  * [#38](https://github.com/hasii2011/albow-python-3/issues/38)
  * [#37](https://github.com/hasii2011/albow-python-3/issues/37)
+ * [#10](https://github.com/hasii2011/albow-python-3/issues/10)
 
  
 ### Version 2.6
