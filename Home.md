@@ -1,7 +1,7 @@
 Welcome to the albow-python-3 wiki!
 
 The online documentation is [here](https://hasii2011.github.io)
-Converting standard [Initialize the PyGame display surface. Create an instance of the RootWidget Albow provides the Shell widget Provide it the Pygame display surface. Create additional widgets if needed and add them as subwidgets of the root widget. If using Shell, create the screens you will be using and display your main screen. Start the frame timer if you will be using it (see RootWidget.set_timer()). Call the run() method of the root widget.](https://www.scribd.com/document/412664425/PyGame-to-Albow)
+Converting standard [Pygame to Albow](https://www.scribd.com/document/412664425/PyGame-to-Albow)
 
 ### Version 2.7
 
