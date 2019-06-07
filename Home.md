@@ -1,7 +1,8 @@
 Welcome to the albow-python-3 wiki!
 
-The online documentation is [here](https://hasii2011.github.io)
-Converting standard [Pygame to Albow](https://www.scribd.com/document/412664425/PyGame-to-Albow)
+* The online documentation is [here](https://hasii2011.github.io)
+* Converting standard [Pygame to Albow](https://www.scribd.com/document/412664425/PyGame-to-Albow)
+
 
 ### Version 2.7
 
