@@ -4,6 +4,8 @@ Welcome to the albow-python-3 wiki!
 * Converting a standard [Pygame App to Albow](https://www.scribd.com/document/412664425/PyGame-to-Albow)
 
 ### Version 2.7.1
+* Update TextBox with last inserted always visible enhancement
+* Fixed TextBox sizing bug 
 
 ### Version 2.7
 
