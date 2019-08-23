@@ -18,3 +18,7 @@ improvements.
 * Version 2.3 is [complete](Python-3-Changes) by [Humberto A. Sanchez II](https://www.linkedin.com/in/hasii/) to make this project work in Python 3. Additionally, it beefs up the documentation, the demonstration program, as well as a major internal refactoring for future maintainability
 * Version 2.3.5 introduced a new minimal ListBox widget based on the PaletteView
 * Version 2.4.0 Fixed bugs in the Reference module;  Completed the Python doc strings for built-in documentation;  Published the documentation
+
+
+TODO:
+After 2.4.0 I need to match they PyPi releases with GitHub Releases
