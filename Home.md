@@ -3,6 +3,10 @@ Welcome to the albow-python-3 wiki!
 * The online documentation is [here](https://hasii2011.github.io)
 * Converting a standard [Pygame App to Albow](https://www.scribd.com/document/415107570/PyGame-to-Albow)
 
+### Version 2.7.7
+* Old demo text fields broken https://github.com/hasii2011/albow-python-3/issues/55
+* Update TextBox for text insertion https://github.com/hasii2011/albow-python-3/issues/54
+
 ### Version 2.7.2
 There were some print statements in various classes that were messing up debug output in StarTrekPy; To make matters worse the print are just blank lines. Patch fix for this
 
