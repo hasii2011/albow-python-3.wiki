@@ -3,6 +3,9 @@ Welcome to the albow-python-3 wiki!
 * The online documentation is [here](https://hasii2011.github.io)
 * Converting a standard [Pygame App to Albow](https://www.scribd.com/document/415107570/PyGame-to-Albow)
 
+### Version 2.7.9
+Our CI build is here:  [Travis CI](https://travis-ci.org/hasii2011/albow-python-3/)
+
 ### Version 2.7.7
 * Old demo text fields broken https://github.com/hasii2011/albow-python-3/issues/55
 * Update TextBox for text insertion https://github.com/hasii2011/albow-python-3/issues/54
